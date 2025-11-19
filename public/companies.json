@@ -1,0 +1,104 @@
+[
+    {
+"id": "1",
+"name": "Aurora Labs",
+"industry": "Software",
+"location": "San Francisco, CA",
+"employees": 120,
+"founded": 2016,
+"description": "AI-driven developer tools that speed up app delivery.",
+"tags": ["AI","DevTools","SaaS"]
+},
+{
+"id": "2",
+"name": "Greenfield Energy",
+"industry": "Energy",
+"location": "Bengaluru, India",
+"employees": 450,
+"founded": 2010,
+"description": "Renewable energy projects across Asia.",
+"tags": ["Renewable","Solar","Infrastructure"]
+},
+{
+"id": "3",
+"name": "Nexa Health",
+"industry": "Healthcare",
+"location": "London, UK",
+"employees": 230,
+"founded": 2018,
+"description": "Telemedicine and remote patient monitoring.",
+"tags": ["HealthTech","Telemedicine"]
+},
+{
+"id": "4",
+"name": "Flicker Studios",
+"industry": "Media",
+"location": "Mumbai, India",
+"employees": 45,
+"founded": 2013,
+"description": "Short-form video production and marketing.",
+"tags": ["Media","Marketing"]
+},
+{
+"id": "5",
+"name": "Atlas Logistics",
+"industry": "Logistics",
+"location": "Dubai, UAE",
+"employees": 980,
+"founded": 2005,
+"description": "Global freight and supply chain solutions.",
+"tags": ["Logistics","Shipping"]
+},
+{
+"id": "6",
+"name": "BluePeak Finance",
+"industry": "Finance",
+"location": "New York, NY",
+"employees": 640,
+"founded": 1999,
+"description": "We provide cloud-native banking infrastructure.",
+"tags": ["FinTech","Banking"]
+},
+{
+"id": "7",
+"name": "Orbital Robotics",
+"industry": "Hardware",
+"location": "Berlin, Germany",
+"employees": 160,
+"founded": 2020,
+"description": "Robotics platforms for warehouse automation.",
+"tags": ["Robotics","Automation"]
+},
+{
+"id": "8",
+"name": "Cocoa & Code",
+"industry": "E-commerce",
+"location": "Bengaluru, India",
+"employees": 28,
+"founded": 2021,
+"description": "Curated gifts and developer merch.",
+"tags": ["Ecommerce","Retail"]
+},
+{
+"id": "9",
+"name": "Helios Biotech",
+"industry": "Biotech",
+"location": "Boston, MA",
+"employees": 300,
+"founded": 2012,
+"description": "Next-gen therapeutics focused on rare diseases.",
+"tags": ["Biotech","Research"]
+},
+{
+"id": "10",
+"name": "ParcelQuick",
+"industry": "Logistics",
+"location": "Bengaluru, India",
+"employees": 150,
+"founded": 2015,
+"description": "Last-mile delivery for small businesses.",
+"tags": ["Logistics","Delivery"]
+}
+]
+
+

@@ -11,7 +11,7 @@ return (
 <div className="flex gap-2 flex-wrap">
 <div>
 <label className="block text-sm mb-1">Search</label>
-<input value={filters.searchQuery} onChange={e=>setFilters(f=>({...f, q:e.target.value, page:1}))}
+<input value={filters.searchQuery} onChange={e=>setFilters(f=>({...f, searchQuery:e.target.value, page:1}))}
 placeholder="Search by name, tag or description"
 className="border rounded px-2 py-1 w-64" />
 </div>
